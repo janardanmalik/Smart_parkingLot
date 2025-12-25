@@ -1,0 +1,29 @@
+QUICK GITHUB SETUP GUIDE
+========================
+
+Follow these steps in order:
+
+1. INITIALIZE GIT:
+   git init
+
+2. ADD ALL FILES:
+   git add .
+
+3. CREATE FIRST COMMIT:
+   git commit -m "Initial commit: Smart Parking Lot Backend System"
+
+4. CREATE REPOSITORY ON GITHUB:
+   - Go to github.com
+   - Click "+" → "New repository"
+   - Name it: smart-parking-lot
+   - DON'T check any boxes (no README, .gitignore, or license)
+   - Click "Create repository"
+
+5. CONNECT AND PUSH (replace YOUR_USERNAME):
+   git remote add origin https://github.com/YOUR_USERNAME/smart-parking-lot.git
+   git branch -M main
+   git push -u origin main
+
+Done! Your code is now on GitHub.
+
+For detailed instructions, see GITHUB_SETUP.md
